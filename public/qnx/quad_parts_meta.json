@@ -1,0 +1,106 @@
+{
+  "version": 2, "endian": "little", "stride": 16,
+  "attributes": [
+    {"name":"position","offset":0,"format":"snorm16x3"},
+    {"name":"normal","offset":6,"format":"snorm8x3"},
+    {"name":"linearRGB","offset":9,"format":"unorm8x3"},
+    {"name":"surface","offset":12,"format":"uint8x4","decode":"roughness / 255, metallic / 255, emission / 32, shaderType - 32"}
+  ],
+  "indices": "uint16, absolute vertex indices, CCW triangles",
+  "offsets": "absolute bytes; +Y up +Z forward; modular parts local to chassis sockets",
+  "chassis_rigid": {
+    "file": "chassis_rigid.bin", "sha256": "aa64e80ea165f0e46912649cfbac76d12feb8b3d9a60f4cd852624e529022bf7",
+    "metersPerUnit": 0.305335257671, "vertexCount": 7206, "indexOffset": 115296, "indexCount": 18432, "triangles": 6144,
+    "sockets": {
+      "fc": [0, 0.14, 0],
+      "sensorTop": [0, 0.128, 0.219],
+      "sensorNose": [0, 0.071, 0.32],
+      "tail": [0, 0.061, -0.32],
+      "clock": [0, 0.128, -0.237],
+      "belly": [0, -0.102, -0.094],
+      "armScale": 1.13,
+      "motors": [[-0.47912, 0.18, -0.3842], [0.47912, 0.18, -0.3842], [-0.47912, 0.18, 0.3842], [0.47912, 0.18, 0.3842]]
+    },
+    "parts": {
+      "body": {"pivot": [0, 0, 0], "vertexOffset": 0, "indexOffset": 115296, "indexCount": 18432, "triangles": 6144}
+    }
+  },
+  "chassis_light": {
+    "file": "chassis_light.bin", "sha256": "07471b867a1c3934b8716400bfdec9ca79460bc21160e4beb4cd9b4d4c84fc5b",
+    "metersPerUnit": 0.305335257671, "vertexCount": 8222, "indexOffset": 131552, "indexCount": 20904, "triangles": 6968,
+    "sockets": {
+      "fc": [0, 0.14, 0],
+      "sensorTop": [0, 0.057, 0.189],
+      "sensorNose": [0, 0.048, 0.29],
+      "tail": [0, -0.012, -0.29],
+      "clock": [0, 0.057, -0.207],
+      "belly": [0, -0.068, -0.094],
+      "armScale": 1,
+      "motors": [[-0.424, 0.18, -0.34], [0.424, 0.18, -0.34], [-0.424, 0.18, 0.34], [0.424, 0.18, 0.34]]
+    },
+    "parts": {
+      "body": {"pivot": [0, 0, 0], "vertexOffset": 0, "indexOffset": 131552, "indexCount": 20904, "triangles": 6968}
+    }
+  },
+  "chassis_heavy": {
+    "file": "chassis_heavy.bin", "sha256": "cf401db8e5591d4478de78da6bdd248ee06a06fa9b16a40ade7528f0640f6a71",
+    "metersPerUnit": 0.305335257671, "vertexCount": 10280, "indexOffset": 164480, "indexCount": 27504, "triangles": 9168,
+    "sockets": {
+      "fc": [0, 0.14, 0],
+      "sensorTop": [0, 0.117, 0.259],
+      "sensorNose": [0, 0.06, 0.36],
+      "tail": [0, 0.05, -0.36],
+      "clock": [0, 0.117, -0.277],
+      "belly": [0, -0.107, -0.154],
+      "armScale": 1.29,
+      "motors": [[-0.54696, 0.18, -0.4386], [0.54696, 0.18, -0.4386], [-0.54696, 0.18, 0.4386], [0.54696, 0.18, 0.4386]]
+    },
+    "parts": {
+      "body": {"pivot": [0, 0, 0], "vertexOffset": 0, "indexOffset": 164480, "indexCount": 27504, "triangles": 9168}
+    }
+  },
+  "chassis_vector": {
+    "file": "chassis_vector.bin", "sha256": "d6b503b4767e3e9c98e6d92b9069214d9c2f8281fc29eb193b788d054cd74de7",
+    "metersPerUnit": 0.305335257671, "vertexCount": 10422, "indexOffset": 166752, "indexCount": 25512, "triangles": 8504,
+    "sockets": {
+      "fc": [0, 0.14, 0],
+      "sensorTop": [0, 0.079, 0.234],
+      "sensorNose": [0, 0.022, 0.335],
+      "tail": [0, 0.012, -0.335],
+      "clock": [0, 0.079, -0.252],
+      "belly": [0, -0.052, -0.094],
+      "armScale": 1.07,
+      "motors": [[-0.45368, 0.18, -0.3638], [0.45368, 0.18, -0.3638], [-0.45368, 0.18, 0.3638], [0.45368, 0.18, 0.3638]]
+    },
+    "parts": {
+      "body": {"pivot": [0, 0, 0], "vertexOffset": 0, "indexOffset": 166752, "indexCount": 25512, "triangles": 8504}
+    }
+  },
+  "parts_kit": {
+    "file": "parts_kit.bin", "sha256": "0940589426347ac684a1632a27a768f85b2516dafa058e22a057206e9d3c76ce",
+    "metersPerUnit": 0.305335257671, "vertexCount": 17854, "indexOffset": 285664, "indexCount": 47004, "triangles": 15668,
+    "parts": {
+      "rotor_compact_cw": {"pivot": [0, 0, 0], "vertexOffset": 0, "indexOffset": 285664, "indexCount": 1320, "triangles": 440},
+      "rotor_compact_ccw": {"pivot": [0, 0, 0], "vertexOffset": 11680, "indexOffset": 288304, "indexCount": 1320, "triangles": 440},
+      "blur_compact": {"pivot": [0, 0, 0], "vertexOffset": 23392, "indexOffset": 290944, "indexCount": 384, "triangles": 128},
+      "rotor_turbo_cw": {"pivot": [0, 0, 0], "vertexOffset": 25440, "indexOffset": 291712, "indexCount": 1032, "triangles": 344},
+      "rotor_turbo_ccw": {"pivot": [0, 0, 0], "vertexOffset": 34016, "indexOffset": 293776, "indexCount": 1032, "triangles": 344},
+      "blur_turbo": {"pivot": [0, 0, 0], "vertexOffset": 42656, "indexOffset": 295840, "indexCount": 384, "triangles": 128},
+      "motor_turbo_collar": {"pivot": [0, 0, 0], "vertexOffset": 44704, "indexOffset": 296608, "indexCount": 5472, "triangles": 1824},
+      "trap_direct": {"pivot": [0, 0, 0], "vertexOffset": 75168, "indexOffset": 307552, "indexCount": 2688, "triangles": 896},
+      "brain_open": {"pivot": [0, 0, 0], "vertexOffset": 92704, "indexOffset": 312928, "indexCount": 5616, "triangles": 1872},
+      "brain_p": {"pivot": [0, 0, 0], "vertexOffset": 123520, "indexOffset": 324160, "indexCount": 1872, "triangles": 624},
+      "brain_pi": {"pivot": [0, 0, 0], "vertexOffset": 136704, "indexOffset": 327904, "indexCount": 2664, "triangles": 888},
+      "brain_twodof": {"pivot": [0, 0, 0], "vertexOffset": 151776, "indexOffset": 333232, "indexCount": 3996, "triangles": 1332},
+      "sensor_budget": {"pivot": [0, 0, 0], "vertexOffset": 177568, "indexOffset": 341224, "indexCount": 648, "triangles": 216},
+      "sensor_gyro": {"pivot": [0, 0, 0], "vertexOffset": 181568, "indexOffset": 342520, "indexCount": 2160, "triangles": 720},
+      "sensor_ff_top": {"pivot": [0, 0, 0], "vertexOffset": 193248, "indexOffset": 346840, "indexCount": 3072, "triangles": 1024},
+      "sensor_ff_nose": {"pivot": [0, 0, 0], "vertexOffset": 209824, "indexOffset": 352984, "indexCount": 3096, "triangles": 1032},
+      "logic_safety_ring": {"pivot": [0, 0, 0], "vertexOffset": 229504, "indexOffset": 359176, "indexCount": 2976, "triangles": 992},
+      "logic_turbo": {"pivot": [0, 0, 0], "vertexOffset": 245728, "indexOffset": 365128, "indexCount": 4224, "triangles": 1408},
+      "tick_greedy": {"pivot": [0, 0, 0], "vertexOffset": 268384, "indexOffset": 373576, "indexCount": 1320, "triangles": 440},
+      "tick_balanced": {"pivot": [0, 0, 0], "vertexOffset": 275520, "indexOffset": 376216, "indexCount": 360, "triangles": 120},
+      "tick_fine": {"pivot": [0, 0, 0], "vertexOffset": 277856, "indexOffset": 376936, "indexCount": 1368, "triangles": 456}
+    }
+  }
+}
